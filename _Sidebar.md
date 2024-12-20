@@ -1,3 +1,3 @@
 ## [[Home]]
-## [[building-and-running]]
-## [[game-rules]]
+## [[building and running]]
+## [[game rules]]
